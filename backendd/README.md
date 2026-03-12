@@ -1,0 +1,1 @@
+Esse projeto é para colocar em prática meus estudos em backend, especialmente node.js e espressjs
